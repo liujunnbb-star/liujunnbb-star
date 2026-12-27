@@ -2,37 +2,37 @@
 
 Building **deterministic, offline-first tools and agent skills** for AI agent safety, coding-agent guardrails, and reproducible academic research workflows.
 
-> Every project and skill below runs offline on the Python standard library with zero third-party runtime dependencies, synthetic demos, reproducible reports, and automated CI tests.
+> **Live Interactive Sites:** [ConsentDiff Workbench](https://liujunnbb-star.github.io/ConsentDiff/) · [PatchFence Workbench](https://liujunnbb-star.github.io/PatchFence/) · [AgentSkills 34-Skill Catalog](https://liujunnbb-star.github.io/AgentSkills/)
 
 ---
 
 ## Featured Open-Source Projects (AI Agent Safety Twin Suite)
 
-### 1. [ConsentDiff v0.4.0](https://github.com/liujunnbb-star/ConsentDiff) — Guard What Agents Execute
+### 1. [ConsentDiff v0.5.0](https://github.com/liujunnbb-star/ConsentDiff) — Guard What Agents Execute
 
 [![CI](https://github.com/liujunnbb-star/ConsentDiff/actions/workflows/ci.yml/badge.svg)](https://github.com/liujunnbb-star/ConsentDiff/actions/workflows/ci.yml)
 [![Workbench](https://img.shields.io/badge/Live-Offline%20Workbench-0b6158)](https://liujunnbb-star.github.io/ConsentDiff/)
 
-- **Approval-Drift Trace Auditor**: compare before/after agent action traces against structured `approve` / `revoke` / `call` events (`0` clean / `1` regression / `2` error) with privacy-preserving text, JSON, and script-free HTML reports.
-- **Ecosystem Ready**: PEP 621 `pip install .`, interactive offline [workbench](https://liujunnbb-star.github.io/ConsentDiff/), LangGraph `interrupt()` integration, 120-item bilingual `ConsentBench`, and built-in `$consent-diff` skill.
+- **Approval-Drift Trace Auditor & Reusable GitHub Action**: compare before/after agent action traces against structured `approve` / `revoke` / `call` events (`0` clean / `1` regression / `2` error) with privacy-preserving text, JSON, and script-free HTML reports.
+- **Multi-Framework Ready**: zero-dependency adapters for **OpenAI** (`tool_calls` / Responses), **Anthropic** (`tool_use`), and **MCP** (`tools/call`), plus LangGraph `interrupt()` integration, 120-item bilingual `ConsentBench`, PEP 621 `pip install .`, and built-in `$consent-diff` skill.
 
-### 2. [PatchFence v0.1.0](https://github.com/liujunnbb-star/PatchFence) — Guard What Coding Agents Edit
+### 2. [PatchFence v0.2.0](https://github.com/liujunnbb-star/PatchFence) — Guard What Coding Agents Edit
 
 [![CI](https://github.com/liujunnbb-star/PatchFence/actions/workflows/ci.yml/badge.svg)](https://github.com/liujunnbb-star/PatchFence/actions/workflows/ci.yml)
 [![Workbench](https://img.shields.io/badge/Live-Offline%20Workbench-0b6158)](https://liujunnbb-star.github.io/PatchFence/)
 
-- **Unified-Diff Scope & Test-Integrity Auditor**: audit `git diff` against a JSON scope policy to catch out-of-scope paths, CI/migration tampering, **deleted test assertions or injected `@unittest.skip`/`pytest.mark.skip` markers**, added secrets, and diff line budgets.
-- **Ecosystem Ready**: PEP 621 `pip install .`, interactive 5-scenario offline [workbench](https://liujunnbb-star.github.io/PatchFence/), broken-vs-fixed `compare` mode, and built-in `$patch-fence` skill.
+- **Unified-Diff Scope & Test-Integrity Gate**: drop into PR CI via `uses: liujunnbb-star/PatchFence@v0.2.0`, pipe `git diff | patchfence audit -`, or run `--git-range` to catch out-of-scope edits, CI tampering, **deleted test assertions or injected skip markers**, added secrets, and diff budgets.
+- **Starter Presets & Workbench**: `patchfence init --preset {agent-safe,hotfix,docs-only,tests-only}`, interactive 5-scenario offline [workbench](https://liujunnbb-star.github.io/PatchFence/), PEP 621 `pip install .`, and built-in `$patch-fence` skill.
 
 ---
 
 ## [AgentSkills](https://github.com/liujunnbb-star/AgentSkills) — 34 Deterministic Skills for Coding Agents
 
 [![Verify Hub](https://github.com/liujunnbb-star/AgentSkills/actions/workflows/verify.yml/badge.svg)](https://github.com/liujunnbb-star/AgentSkills/actions/workflows/verify.yml)
-[![Skills](https://img.shields.io/badge/Skills-34-0b6158)](https://github.com/liujunnbb-star/AgentSkills)
-[![Tests](https://img.shields.io/badge/Unit%20Tests-679%20passing-2e7d32)](https://github.com/liujunnbb-star/AgentSkills)
+[![Catalog](https://img.shields.io/badge/Live-Interactive%20Catalog-0b6158)](https://liujunnbb-star.github.io/AgentSkills/)
+[![Tests](https://img.shields.io/badge/Unit%20Tests-690%20passing-2e7d32)](https://github.com/liujunnbb-star/AgentSkills)
 
-Designed for **Codex**, **Claude Code**, and compatible agent workflows. Install by category or skill name via the unified hub:
+Browse, search, and compose custom install commands on the **[Interactive Catalog](https://liujunnbb-star.github.io/AgentSkills/)**, or install directly for **Codex** / **Claude Code**:
 
 ```sh
 git clone https://github.com/liujunnbb-star/AgentSkills.git && cd AgentSkills
